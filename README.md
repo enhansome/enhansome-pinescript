@@ -101,7 +101,7 @@
 
 ### Screeners
 
-* [TradingView Screener](https://github.com/shner-elmo/TradingView-Screener) ⭐ 1,375 | 🐛 3 | 🌐 Python | 📅 2026-11-27 - A Python package that lets you create TradingView screeners by interacting directly with TradingView's API.
+* [TradingView Screener](https://github.com/shner-elmo/TradingView-Screener) ⭐ 1,376 | 🐛 3 | 🌐 Python | 📅 2026-11-28 - A Python package that lets you create TradingView screeners by interacting directly with TradingView's API.
 * [Indices Sector Sigma Spikes](https://www.tradingview.com/script/B3aLMAHh-Indices-Sector-SigmaSpikes/) - Aims to provide a bird's-eye view across sector indices, to find which sector is having a significant or 'out-of-norm' move in either direction.
 * [Mean Reversion Channel](https://www.tradingview.com/script/Lr5QD0kK-Screener-Mean-Reversion-Channel/) - Scans through up to 40 symbols and lists the symbols that are currently within the overbought or oversold zone as defined by the Mean Reversion Channel indicator.
 * [120 Ticker Screener](https://www.tradingview.com/script/0h0gKNcy-120x-ticker-screener-composite-tickers/) - In specific circumstances it is possible to extract data far above the 40 `request.*()` call limit for one script.
@@ -198,18 +198,18 @@ because a reader looking for automation is not looking for a notifier.
 
 The language used to be locked to the platform. These projects run a Pine script from your own machine or browser, against your own OHLCV data.
 
-* [PineTS](https://github.com/LuxAlgo/PineTS) ⭐ 990 | 🐛 52 | 🌐 TypeScript | 📅 2026-11-13 - Transpiler and runtime that executes Pine Script indicators and strategies outside TradingView, published as the `pinets` npm package.
-* [pynecore](https://github.com/PyneSys/pynecore) ⭐ 282 | 🐛 4 | 🌐 Python | 📅 2026-11-27 - A Pine Script-compatible Python runtime for indicators and strategies, aimed at backtesting and live execution from Python.
-* [pineforge-engine](https://github.com/pineforge-4pass/pineforge-engine) ⭐ 217 | 🐛 48 | 🌐 C++ | 📅 2026-11-28 - Open-source C++17 engine for backtesting and forward execution of Pine strategies at speed.
-* [DegenView](https://github.com/degenview/degenview) ⭐ 180 | 🐛 74 | 🌐 Rust | 📅 2026-11-28 - An open-source TradingView alternative that renders Pine scripts on its own charts.
-* [OpenPineScript](https://github.com/be-thomas/OpenPineScript) ⭐ 82 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-25 - Open-source Pine Script compiler and runtime for v1 through v6, in Node.js, the browser or Python.
+* [PineTS](https://github.com/LuxAlgo/PineTS) ⭐ 994 | 🐛 53 | 🌐 TypeScript | 📅 2026-11-13 - Transpiler and runtime that executes Pine Script indicators and strategies outside TradingView, published as the `pinets` npm package.
+* [pynecore](https://github.com/PyneSys/pynecore) ⭐ 285 | 🐛 4 | 🌐 Python | 📅 2026-11-27 - A Pine Script-compatible Python runtime for indicators and strategies, aimed at backtesting and live execution from Python.
+* [pineforge-engine](https://github.com/pineforge-4pass/pineforge-engine) ⭐ 216 | 🐛 45 | 🌐 C++ | 📅 2026-11-29 - Open-source C++17 engine for backtesting and forward execution of Pine strategies at speed.
+* [DegenView](https://github.com/degenview/degenview) ⭐ 188 | 🐛 79 | 🌐 Rust | 📅 2026-11-29 - An open-source TradingView alternative that renders Pine scripts on its own charts.
+* [OpenPineScript](https://github.com/be-thomas/OpenPineScript) ⭐ 84 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-25 - Open-source Pine Script compiler and runtime for v1 through v6, in Node.js, the browser or Python.
 
 <a name="Development-Tools" />
 
 ## Development Tools
 
 * [Python TradingView TA](https://github.com/deathlyface/python-tradingview-ta) ⚠️ Archived - Unofficial TradingView technical analysis wrapper. Reads the ratings off a symbol's page, which is the cheapest way to get a second opinion into a script.
-* [TradingView MCP server](https://github.com/daviddme/tradingview-indicator-search-mcp-server) ⭐ 143 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-25 - Model Context Protocol server that searches TradingView's indicators and strategies and returns their Pine source, so an agent can read the code before it writes any.
+* [TradingView MCP server](https://github.com/daviddme/tradingview-indicator-search-mcp-server) ⭐ 144 | 🐛 0 | 🌐 JavaScript | 📅 2026-07-25 - Model Context Protocol server that searches TradingView's indicators and strategies and returns their Pine source, so an agent can read the code before it writes any.
 * [TradingView strategy optimizer](https://github.com/Roboquant-AI/tradingview-optimizer) ⭐ 63 | 🐛 1 | 🌐 TypeScript | 📅 2026-09-21 - Open-source browser extension that grid-searches and walk-forward tests a strategy's inputs, and draws the result as a heatmap.
 * [Pine Script Pro](https://github.com/revanthpobala/pinescript-vscode-extension) ⭐ 39 | 🐛 8 | 🌐 TypeScript | 📅 2026-11-19 - Professional language support for Pine Script: static analysis, type-infection checking and intelligent tooltips for advanced TradingView developers.
 * [Pine Script lookahead checker](https://github.com/Stochastly/stochastly-calculators/tree/main/pine-script-lookahead-checker) ⭐ 0 | 🐛 0 | 🌐 TypeScript | 📅 2026-11-14 - Open-source static check that flags `request.security` calls using `lookahead_on` without a history offset, which leak higher-timeframe values into past bars.
@@ -244,4 +244,4 @@ The language used to be locked to the platform. These projects run a Pine script
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
