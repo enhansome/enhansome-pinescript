@@ -17,11 +17,11 @@
                 "id": 147809279,
                 "language": null,
                 "license": "GPL-3.0",
-                "last_commit": "2026-10-19T06:28:30Z",
+                "last_commit": "2026-12-02T01:25:44Z",
                 "open_issues": 0,
                 "owner": "everget",
                 "repo": "tradingview-pinescript-indicators",
-                "stars": 976,
+                "stars": 977,
                 "topics": [
                   "average",
                   "bands",
@@ -74,55 +74,6 @@
           "description": null,
           "node_type": "group",
           "title": "Collections"
-        },
-        {
-          "children": [
-            {
-              "node_type": "item",
-              "title": "TradingView Screener",
-              "description": "A Python package that lets you create TradingView screeners by interacting directly with TradingView's API.",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "A package that lets you create TradingView screeners in Python",
-                "homepage": "https://shner-elmo.github.io/TradingView-Screener",
-                "id": 497854996,
-                "language": "Python",
-                "license": "MIT",
-                "last_commit": "2026-11-30T19:47:00Z",
-                "open_issues": 3,
-                "owner": "shner-elmo",
-                "repo": "TradingView-Screener",
-                "stars": 1381,
-                "topics": [
-                  "cfd",
-                  "crypto",
-                  "forex",
-                  "indices",
-                  "live-data",
-                  "quant",
-                  "quantitative-finance",
-                  "stock",
-                  "stock-market",
-                  "stock-scanner",
-                  "stock-screener",
-                  "stonk",
-                  "ta",
-                  "technical-analysis",
-                  "trading",
-                  "tradingview",
-                  "tradingview-api",
-                  "tradingview-scanner",
-                  "tradingview-screener",
-                  "tvscreener"
-                ]
-              },
-              "first_seen": "2026-08-28T04:55:39.421Z"
-            }
-          ],
-          "description": null,
-          "node_type": "group",
-          "title": "Screeners"
         }
       ],
       "title": "Indicators"
@@ -382,11 +333,11 @@
             "id": 257615431,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-26T07:58:38Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-01T15:45:43Z",
+            "open_issues": 1,
             "owner": "fabston",
             "repo": "TradingView-Webhook-Bot",
-            "stars": 1921,
+            "stars": 1923,
             "topics": [
               "bitcoin",
               "bot",
@@ -501,7 +452,7 @@
             "open_issues": 53,
             "owner": "LuxAlgo",
             "repo": "PineTS",
-            "stars": 1003,
+            "stars": 1004,
             "topics": [
               "backtesting",
               "luxalgo",
@@ -539,7 +490,7 @@
             "id": 911400708,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T20:33:16Z",
+            "last_commit": "2026-12-02T16:09:18Z",
             "open_issues": 4,
             "owner": "PyneSys",
             "repo": "pynecore",
@@ -565,18 +516,47 @@
         },
         {
           "node_type": "item",
+          "title": "DegenView",
+          "description": "An open-source TradingView alternative that renders Pine scripts on its own charts.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Open-source TradingView alternative with Pine script support",
+            "homepage": "https://degenview.app",
+            "id": 1412869635,
+            "language": "Rust",
+            "license": "GPL-3.0",
+            "last_commit": "2026-12-02T16:17:52Z",
+            "open_issues": 84,
+            "owner": "degenview",
+            "repo": "degenview",
+            "stars": 226,
+            "topics": [
+              "charts",
+              "crypto",
+              "pine-script",
+              "pinescript",
+              "stock",
+              "trading",
+              "tradingview"
+            ]
+          },
+          "first_seen": "2026-11-18T02:38:06.827Z"
+        },
+        {
+          "node_type": "item",
           "title": "pineforge-engine",
           "description": "Open-source C++17 engine for backtesting and forward execution of Pine strategies at speed.",
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Open-source C++17 engine for backtesting and forward execution, with a versioned C ABI; Pine Script v6 runs through code generation. Against TradingView's own trade lists (309 open-corpus strategies, 741 closed-test scripts), 7,993 graded probes: 7,933 excellent, 45 strong, 15 below strong. Apache-2.0.",
+            "description": "Open-source C++17 engine for backtesting and forward execution, with a versioned C ABI; Pine Script v6 runs through code generation. Against TradingView's own trade lists (309 open-corpus strategies, 914 closed-test scripts), 9,994 graded probes: 9,711 excellent, 176 strong, 107 below strong. Apache-2.0.",
             "homepage": "https://pineforge.dev",
             "id": 1229472500,
             "language": "C++",
             "license": "Apache-2.0",
-            "last_commit": "2026-12-01T08:48:03Z",
-            "open_issues": 71,
+            "last_commit": "2026-12-02T14:55:32Z",
+            "open_issues": 37,
             "owner": "pineforge-4pass",
             "repo": "pineforge-engine",
             "stars": 218,
@@ -607,35 +587,6 @@
         },
         {
           "node_type": "item",
-          "title": "DegenView",
-          "description": "An open-source TradingView alternative that renders Pine scripts on its own charts.",
-          "children": [],
-          "repo_info": {
-            "archived": false,
-            "description": "Open-source TradingView alternative with Pine script support",
-            "homepage": "https://degenview.app",
-            "id": 1412869635,
-            "language": "Rust",
-            "license": "GPL-3.0",
-            "last_commit": "2026-12-01T09:33:16Z",
-            "open_issues": 68,
-            "owner": "degenview",
-            "repo": "degenview",
-            "stars": 211,
-            "topics": [
-              "charts",
-              "crypto",
-              "pine-script",
-              "pinescript",
-              "stock",
-              "trading",
-              "tradingview"
-            ]
-          },
-          "first_seen": "2026-11-18T02:38:06.827Z"
-        },
-        {
-          "node_type": "item",
           "title": "OpenPineScript",
           "description": "Open-source Pine Script compiler and runtime for v1 through v6, in Node.js, the browser or Python.",
           "children": [],
@@ -650,7 +601,7 @@
             "open_issues": 2,
             "owner": "be-thomas",
             "repo": "OpenPineScript",
-            "stars": 85,
+            "stars": 86,
             "topics": [
               "algorithmic-trading",
               "backtest",
@@ -698,7 +649,7 @@
             "open_issues": 41,
             "owner": "AnalyzerREST",
             "repo": "python-tradingview-ta",
-            "stars": 1261,
+            "stars": 1262,
             "topics": [
               "technical-analysis",
               "tradingview",
@@ -875,7 +826,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T09:36:20.558Z",
+    "last_updated": "2026-12-02T16:26:45.756Z",
     "original_repository_info": {
       "archived": false,
       "description": "A Comprehensive Collection of Everything Related to Tradingview Pine Script. ",
@@ -887,7 +838,7 @@
       "open_issues": 19,
       "owner": "pAulseperformance",
       "repo": "awesome-pinescript",
-      "stars": 2007,
+      "stars": 2009,
       "topics": [
         "algorithmic-trading",
         "awesome",

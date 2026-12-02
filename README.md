@@ -71,7 +71,7 @@
 
 * [TV Public Scripts](https://www.tradingview.com/scripts/) - TradingView's public library contains all user-published scripts.
 * [Editors Picks](https://www.tradingview.com/scripts/editors-picks/) - TradingView's curated list of the best indicators.
-* [Awesome TradingView](https://github.com/tradingview/awesome-tradingview) ⭐ 837 | 🐛 19 | 📅 2026-06-01 - TradingView's own curated list, covering the charting libraries and widgets rather than the language.
+* [Awesome TradingView](https://github.com/tradingview/awesome-tradingview) ⭐ 837 | 🐛 18 | 📅 2026-06-01 - TradingView's own curated list, covering the charting libraries and widgets rather than the language.
 
 <a name="Indicators" />
 
@@ -89,7 +89,7 @@
 
 ### Collections
 
-* [Pine Script Indicators Collection](https://github.com/everget/tradingview-pinescript-indicators) ⭐ 976 | 🐛 0 | 📅 2026-10-19 - A collection of various technical indicators.
+* [Pine Script Indicators Collection](https://github.com/everget/tradingview-pinescript-indicators) ⭐ 977 | 🐛 0 | 📅 2026-12-02 - A collection of various technical indicators.
 * [Pine Script To ThinkScript Repo](https://github.com/bingit2/TradingView-to-ThinkorSwim) ⭐ 147 | 🐛 0 | 📅 2021-01-30 - Repository of Pine Script indicators converted to TOS ThinkScript.
 * [Pine Coders Publications](https://www.tradingview.com/u/PineCoders/#published-scripts) - A plethora of useful techniques developed by the Pine Coders account.
 * [Traderslist](https://www.traderslist.io) - Discover trading indicators, tools and algorithms.
@@ -101,10 +101,10 @@
 
 ### Screeners
 
-* [TradingView Screener](https://github.com/shner-elmo/TradingView-Screener) ⭐ 1,381 | 🐛 3 | 🌐 Python | 📅 2026-11-30 - A Python package that lets you create TradingView screeners by interacting directly with TradingView's API.
 * [Indices Sector Sigma Spikes](https://www.tradingview.com/script/B3aLMAHh-Indices-Sector-SigmaSpikes/) - Aims to provide a bird's-eye view across sector indices, to find which sector is having a significant or 'out-of-norm' move in either direction.
 * [Mean Reversion Channel](https://www.tradingview.com/script/Lr5QD0kK-Screener-Mean-Reversion-Channel/) - Scans through up to 40 symbols and lists the symbols that are currently within the overbought or oversold zone as defined by the Mean Reversion Channel indicator.
 * [120 Ticker Screener](https://www.tradingview.com/script/0h0gKNcy-120x-ticker-screener-composite-tickers/) - In specific circumstances it is possible to extract data far above the 40 `request.*()` call limit for one script.
+* [TradingView Screener](https://github.com/shner-elmo/TradingView-Screener) - A Python package that lets you create TradingView screeners by interacting directly with TradingView's API.
 
 ### Math
 
@@ -189,7 +189,7 @@ and nothing about an entry is decided by that.
 Delivers the alert, and stops there, with no order attached. Kept apart from the section above
 because a reader looking for automation is not looking for a notifier.
 
-* [Python Webhook Alert Provider](https://github.com/fabston/TradingView-Webhook-Bot) ⭐ 1,921 | 🐛 3 | 🌐 Python | 📅 2026-11-26 - Listens to TradingView alerts over a webhook with Flask and forwards them to Telegram, Discord, Twitter and email.
+* [Python Webhook Alert Provider](https://github.com/fabston/TradingView-Webhook-Bot) ⭐ 1,923 | 🐛 1 | 🌐 Python | 📅 2026-12-01 - Listens to TradingView alerts over a webhook with Flask and forwards them to Telegram, Discord, Twitter and email.
 * [Quantium Signal](https://github.com/quantium-ai/signal) ⭐ 22 | 🐛 0 | 🌐 Python | 📅 2025-02-25 - A self-hosted SMTP server that lets you use TradingView alerts without the premium plan.
 * [mkt-alerts](https://github.com/dzianisv/mkt-alerts) ⭐ 3 | 🐛 0 | 🌐 TypeScript | 📅 2026-10-24 - Self-hosted CLI that evaluates Pine Script v5 indicators independently and delivers price, RSI, MACD and custom alerts via ntfy, email or Telegram.
 * [Alertatron](https://alertatron.com/) - Relays TradingView alerts to Telegram, Discord, Slack, email or a webhook, with a chart snapshot attached.
@@ -198,11 +198,11 @@ because a reader looking for automation is not looking for a notifier.
 
 The language used to be locked to the platform. These projects run a Pine script from your own machine or browser, against your own OHLCV data.
 
-* [PineTS](https://github.com/LuxAlgo/PineTS) ⭐ 1,003 | 🐛 53 | 🌐 TypeScript | 📅 2026-11-13 - Transpiler and runtime that executes Pine Script indicators and strategies outside TradingView, published as the `pinets` npm package.
-* [pynecore](https://github.com/PyneSys/pynecore) ⭐ 287 | 🐛 4 | 🌐 Python | 📅 2026-11-30 - A Pine Script-compatible Python runtime for indicators and strategies, aimed at backtesting and live execution from Python.
-* [pineforge-engine](https://github.com/pineforge-4pass/pineforge-engine) ⭐ 218 | 🐛 71 | 🌐 C++ | 📅 2026-12-01 - Open-source C++17 engine for backtesting and forward execution of Pine strategies at speed.
-* [DegenView](https://github.com/degenview/degenview) ⭐ 211 | 🐛 68 | 🌐 Rust | 📅 2026-12-01 - An open-source TradingView alternative that renders Pine scripts on its own charts.
-* [OpenPineScript](https://github.com/be-thomas/OpenPineScript) ⭐ 85 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-29 - Open-source Pine Script compiler and runtime for v1 through v6, in Node.js, the browser or Python.
+* [PineTS](https://github.com/LuxAlgo/PineTS) ⭐ 1,004 | 🐛 53 | 🌐 TypeScript | 📅 2026-11-13 - Transpiler and runtime that executes Pine Script indicators and strategies outside TradingView, published as the `pinets` npm package.
+* [pynecore](https://github.com/PyneSys/pynecore) ⭐ 287 | 🐛 4 | 🌐 Python | 📅 2026-12-02 - A Pine Script-compatible Python runtime for indicators and strategies, aimed at backtesting and live execution from Python.
+* [DegenView](https://github.com/degenview/degenview) ⭐ 226 | 🐛 84 | 🌐 Rust | 📅 2026-12-02 - An open-source TradingView alternative that renders Pine scripts on its own charts.
+* [pineforge-engine](https://github.com/pineforge-4pass/pineforge-engine) ⭐ 218 | 🐛 37 | 🌐 C++ | 📅 2026-12-02 - Open-source C++17 engine for backtesting and forward execution of Pine strategies at speed.
+* [OpenPineScript](https://github.com/be-thomas/OpenPineScript) ⭐ 86 | 🐛 2 | 🌐 TypeScript | 📅 2026-11-29 - Open-source Pine Script compiler and runtime for v1 through v6, in Node.js, the browser or Python.
 
 <a name="Development-Tools" />
 
@@ -244,4 +244,4 @@ The language used to be locked to the platform. These projects run a Pine script
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
